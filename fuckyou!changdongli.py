@@ -139,15 +139,15 @@ def insert_new_record(db_path, input_date):
         # 设置新记录的 ID 和默认值
         if last_record:
             new_id = last_record[0] + 1
-            new_stratpoint = last_record[1] if last_record[1] else "30.172167, 120.151207"
-            new_endpoint = last_record[2] if last_record[2] else "30.171010, 120.152507"
-            new_pathline = last_record[3] if last_record[3] else "30.172167, 120.151207|30.171800, 120.151500|30.171400, 120.151800|30.171010, 120.152507"
+            new_stratpoint = last_record[1] if last_record[1] else ""
+            new_endpoint = last_record[2] if last_record[2] else ""
+            new_pathline = last_record[3] if last_record[3] else ""
             new_flag = last_record[5] if last_record[5] is not None else 0
         else:
             new_id = 1
-            new_stratpoint = "30.172167, 120.151207"
-            new_endpoint = "30.171010, 120.152507"
-            new_pathline = "30.172167, 120.151207|30.171800, 120.151500|30.171400, 120.151800|30.171010, 120.152507"
+            new_stratpoint = ""
+            new_endpoint = ""
+            new_pathline = ""
             new_flag = 0
         
         # 随机生成记录的其他字段值
